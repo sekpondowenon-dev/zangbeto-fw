@@ -1,0 +1,31 @@
+# Dossiers de compilation
+build/
+build-*/
+cmake-build-*/
+
+# Fichiers générés par CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# Objets et exécutables
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.exe
+
+# Qt
+*.pro.user
+CMakeLists.txt.user
+*_autogen/
+
+# Éditeurs
+.vscode/
+.idea/
+
+# Base de données et journaux de test
+*.db
+*.log
