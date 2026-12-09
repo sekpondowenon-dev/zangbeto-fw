@@ -29,3 +29,6 @@ CMakeLists.txt.user
 # Base de données et journaux de test
 *.db
 *.log
+
+# Fichiers temporaires des tests
+test_tmp_*
